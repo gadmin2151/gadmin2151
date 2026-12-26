@@ -27,14 +27,14 @@ The projects below show how I approach repeatable deployments, controlled change
       <p><strong>Your applications. One gateway.</strong></p>
       <p>A self-hosted Nginx gateway for Docker applications: domain routing, outbound remote agents, TLS and traffic monitoring.</p>
       <p><code>Nginx</code> <code>Docker</code> <code>Python</code></p>
-      <a href="https://github.com/gadmin2151/ambergate">Explore the gateway →</a>
+      <a href="https://github.com/gadmin2151/ambergate">Explore the gateway →</a> · <a href="https://github.com/gadmin2151/ambergate/blob/main/.github/workflows/docker.yml">Build and checks</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/gadmin2151/OpenMikroRout">02 / OpenMikroRout</a></h3>
       <p><strong>Controlled network changes.</strong></p>
       <p>Linux IPv4 routing with WireGuard, firewall/NAT, VLANs and DHCP. Configuration preview, controlled apply and rollback, with nDPI traffic diagnostics.</p>
       <p><code>Linux</code> <code>WireGuard</code> <code>iptables</code></p>
-      <a href="https://github.com/gadmin2151/OpenMikroRout">Explore the router →</a>
+      <a href="https://github.com/gadmin2151/OpenMikroRout">Explore the router →</a> · <a href="https://github.com/gadmin2151/OpenMikroRout/blob/main/.github/workflows/ci.yml">Build and checks</a>
     </td>
   </tr>
   <tr>
@@ -43,22 +43,25 @@ The projects below show how I approach repeatable deployments, controlled change
       <p><strong>SSH through Iroh.</strong></p>
       <p>SSH, SFTP and port forwarding through an Iroh relay to a standard OpenSSH server. A Rust transport and CLI, with desktop clients and packaged releases for Linux, macOS and Windows.</p>
       <p><code>Rust</code> <code>Iroh</code> <code>OpenSSH</code></p>
-      <a href="https://github.com/gadmin2151/sshi">Explore the connection tools →</a>
+      <a href="https://github.com/gadmin2151/sshi">Explore the connection tools →</a> · <a href="https://github.com/gadmin2151/sshi/blob/main/.github/workflows/release.yml">Build and checks</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/gadmin2151/Finora">04 / Finora</a></h3>
       <p><strong>A clearer picture of your money.</strong></p>
       <p>Self-hosted personal finance with receipt scanning, shared workspaces, a web interface and a native Android application.</p>
       <p><code>FastAPI</code> <code>PostgreSQL</code> <code>Kotlin</code></p>
-      <a href="https://github.com/gadmin2151/Finora">Explore the workspace →</a>
+      <a href="https://github.com/gadmin2151/Finora">Explore the workspace →</a> · <a href="https://github.com/gadmin2151/Finora/blob/main/.github/workflows/ci.yml">Build and checks</a>
     </td>
   </tr>
 </table>
 
 ### More public projects
 
+See the rest of my public projects, from Android telephony to self-hosted business tools.
+
 | Project                                                        | What it does                                                                           | Delivery                                       |
 | :------------------------------------------------------------- | :------------------------------------------------------------------------------------- | :--------------------------------------------- |
+| [Free SIM PBX](https://github.com/gadmin2151/FreeSimPBX) | Android gateway that bridges voice calls from a SIM to SIP clients or FreePBX. Documented target: Pixel 8. | [Setup and device checks](https://github.com/gadmin2151/FreeSimPBX/blob/main/PIXEL8.md) · [CI](https://github.com/gadmin2151/FreeSimPBX/blob/main/.github/workflows/ci.yml) |
 | [27G Freelance](https://github.com/gadmin2151/27G-Freelans) | Self-hosted CRM for time tracking and reconciliation, with separate client and payer portals. | Docker Compose · HTTP API · MCP |
 | [27G-StorageS3](https://github.com/gadmin2151/27G-StorageS3)   | Experimental self-hosted storage with a partial S3 API, web console and storage nodes. | Docker Compose · persistence and update checks |
 | [Cool Assist Ai](https://github.com/gadmin2151/cool-assist-Ai) | Meeting recording and transcription with macOS, Android and Electron clients.          | CI build checks · installer packaging          |
