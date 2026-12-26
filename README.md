@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://cv.gadmin.md"><strong>CV · experience</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gheorghe-plesca-891006218/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="https://27g.md"><strong>27G · products</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/gadmin2151?tab=repositories"><strong>Public repositories</strong></a> &nbsp;·&nbsp;
   <a href="#how-i-build"><strong>How I build</strong></a>
@@ -13,7 +14,9 @@
 
 I'm **Gheorghe Pleșca**, a DevOps / infrastructure engineer. I work with Linux servers, networking, containers and self-hosted services, and design software around practical operational needs.
 
-My projects connect **infrastructure**, **desktop and mobile applications**, and **retail systems**. I care about clear architecture, repeatable deployments, controlled changes and documentation that helps people run a project themselves.
+In my professional work, I help deploy and operate **SiMBA / C&Mon!**, which monitors utility meters over LoRaWAN. I coordinate technical requirements and integrations across software and embedded teams. In retail, I work with developers on connecting Linux POS and scales with systems such as 1C.
+
+The projects below show how I approach repeatable deployments, controlled changes, and software people can operate themselves.
 
 ### Selected public projects
 
@@ -56,6 +59,7 @@ My projects connect **infrastructure**, **desktop and mobile applications**, and
 
 | Project                                                        | What it does                                                                           | Delivery                                       |
 | :------------------------------------------------------------- | :------------------------------------------------------------------------------------- | :--------------------------------------------- |
+| [27G Freelance](https://github.com/gadmin2151/27G-Freelans) | Self-hosted CRM for time tracking and reconciliation, with separate client and payer portals. | Docker Compose · HTTP API · MCP |
 | [27G-StorageS3](https://github.com/gadmin2151/27G-StorageS3)   | Experimental self-hosted storage with a partial S3 API, web console and storage nodes. | Docker Compose · persistence and update checks |
 | [Cool Assist Ai](https://github.com/gadmin2151/cool-assist-Ai) | Meeting recording and transcription with macOS, Android and Electron clients.          | CI build checks · installer packaging          |
 | [ParkedTube](https://github.com/gadmin2151/ParkedTube)         | YouTube for supported Android Auto parked-app screens.                                 | Docker builds · signed APK and SHA-256         |
